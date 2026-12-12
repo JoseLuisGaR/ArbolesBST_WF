@@ -1,9 +1,6 @@
-﻿################################################################################
-# Este archivo .gitignore ha sido creado automáticamente por Microsoft(R) Visual Studio.
-################################################################################
-
-/.vs
-/AgendaContactosWF/obj
-/GestorDespensaWF/obj
-/RegistroCalificacionesWF/bin/Release/net10.0-windows
-/AgendaContactosWF/bin
+# Archivos generados por Visual Studio y .NET
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo

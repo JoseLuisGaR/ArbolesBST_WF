@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GestorDespensaWF/GestorDespensaWF.csproj" />
+  <Project Path="AgendaContactosWF/AgendaContactosWF.csproj" />
+  <Project Path="RegistroCalificacionesWF/RegistroCalificacionesWF.csproj" />
+</Solution>
