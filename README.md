@@ -1,7 +1,6 @@
 # Árboles Binarios de Búsqueda — 3 aplicaciones Windows Forms (.NET 10)
 
-Versión WinForms de los tres programas, con la misma configuración que
-`Leslie0804/AppArbolesGrafosWF` (`net10.0-windows`, `UseWindowsForms`, `Nullable`).
+Versión WinForms de los tres programas (`net10.0-windows`, `UseWindowsForms`, `Nullable`).
 Los tres proyectos son **independientes** (no comparten código); la solución
 `ArbolesBST_WF.slnx` solo los agrupa para abrirlos juntos en Visual Studio 2022/2026.
 
